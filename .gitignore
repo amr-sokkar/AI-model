@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw & processed datasets (never redistribute)
+data/*
+!data/.gitkeep
+
+# Experiment outputs & checkpoints
+experiments/*
+!experiments/.gitkeep
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Model weights & binary dumps
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.bin
+*.csv
+!splits/*.csv
+!docs/**/*.csv

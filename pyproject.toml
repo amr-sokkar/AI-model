@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mmwave-har"
+version = "0.1.0"
+description = "60 GHz mmWave radar human activity and fall recognition pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.15.0",
+    "numpy==2.3.3",
+    "PyYAML==6.0.4",
+    "pytest==9.2.0",
+    "matplotlib==3.10.6",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "fast: fast unit tests without real dataset or training I/O",
+    "slow: end-to-end dataset inspection and smoke training tests",
+]
