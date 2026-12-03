@@ -1,0 +1,126 @@
+{
+  "num_subjects": 11,
+  "num_recordings": 55,
+  "num_aligned_frames": 460392,
+  "num_windows": 23090,
+  "skipped_malformed_rows": 7,
+  "empirical_frame_rate_hz": 21.008,
+  "median_frame_dt_ms": 47.6,
+  "points_per_frame": {
+    "min": 1,
+    "median": 20.0,
+    "p95": 89.0,
+    "max": 248
+  },
+  "raw_frame_counts": {
+    "Falling": 14467,
+    "Kneeling-Stationary": 311,
+    "LayBed-Stationary": 18761,
+    "LayFloor": 11,
+    "LayFloor-Stationary": 11384,
+    "Sit-Stationary": 21134,
+    "Transition-Kneeling-to-Stand": 255,
+    "Transition-LayBed-to-Sit": 17343,
+    "Transition-LayFloor-to-Stand": 32594,
+    "Transition-Sit-to-LayBed": 15795,
+    "Transition-Sit-to-Laybed": 29,
+    "Transition-Sit-to-Stand": 14659,
+    "Transition-Stand-to-Sit": 18831,
+    "Walking": 294818
+  },
+  "raw_durations_s": {
+    "Falling": 688.63,
+    "Kneeling-Stationary": 14.8,
+    "LayBed-Stationary": 893.03,
+    "LayFloor": 0.52,
+    "LayFloor-Stationary": 541.88,
+    "Sit-Stationary": 1005.98,
+    "Transition-Kneeling-to-Stand": 12.14,
+    "Transition-LayBed-to-Sit": 825.53,
+    "Transition-LayFloor-to-Stand": 1551.48,
+    "Transition-Sit-to-LayBed": 751.85,
+    "Transition-Sit-to-Laybed": 1.38,
+    "Transition-Sit-to-Stand": 697.77,
+    "Transition-Stand-to-Sit": 896.36,
+    "Walking": 14033.42
+  },
+  "shared_frame_counts": {
+    "standing_walking": 294818,
+    "sitting": 54624,
+    "lying_down": 51928,
+    "falls": 14467
+  },
+  "shared_durations_s": {
+    "standing_walking": 14033.42,
+    "sitting": 2600.12,
+    "lying_down": 2471.79,
+    "falls": 688.63
+  },
+  "shared_window_counts": {
+    "standing_walking": 16006,
+    "sitting": 2580,
+    "lying_down": 3105,
+    "falls": 1399
+  },
+  "tensor_shapes": {
+    "points": [
+      36,
+      64,
+      5
+    ],
+    "mask": [
+      36,
+      64
+    ],
+    "label": []
+  },
+  "feature_value_stats": {
+    "X": {
+      "min": -6.5622,
+      "p05": -2.1009,
+      "median": 0.2609,
+      "p95": 1.9603,
+      "max": 6.4662
+    },
+    "Y": {
+      "min": 0.0413,
+      "p05": 1.5173,
+      "median": 3.0222,
+      "p95": 4.9293,
+      "max": 7.4842
+    },
+    "Z": {
+      "min": -4.0502,
+      "p05": -1.1175,
+      "median": -0.3529,
+      "p95": 0.1157,
+      "max": 4.8943
+    },
+    "velocity": {
+      "min": -4.3837,
+      "p05": -0.835,
+      "median": -0.0697,
+      "p95": 0.7655,
+      "max": 4.4531
+    },
+    "snr": {
+      "min": 0.0,
+      "p05": 5.76,
+      "median": 26.76,
+      "p95": 138.0,
+      "max": 2564.76
+    }
+  },
+  "target_id_top_counts": {
+    "0": 3172251,
+    "1": 980723,
+    "7": 861595,
+    "3": 834470,
+    "8": 784695,
+    "4": 745993,
+    "2": 691862,
+    "5": 482744,
+    "9": 461262,
+    "6": 428853
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.0",
+  "dataset": "mm_adl",
+  "split_policy": "disjoint_by_subject_id_and_recording_id",
+  "splits": {
+    "train": {
+      "subjects": [
+        "sub-01",
+        "sub-02",
+        "sub-03",
+        "sub-04",
+        "sub-07",
+        "sub-08",
+        "sub-09"
+      ],
+      "recording_ids": [
+        "sub-01_protocol-fall_run-01",
+        "sub-01_protocol-lie_run-01",
+        "sub-01_protocol-sit_run-01",
+        "sub-01_protocol-sit_run-02",
+        "sub-01_protocol-walk_run-01",
+        "sub-02_protocol-fall_run-01",
+        "sub-02_protocol-fall_run-02",
+        "sub-02_protocol-lie_run-01",
+        "sub-02_protocol-lie_run-02",
+        "sub-02_protocol-lie_run-03",
+        "sub-02_protocol-sit_run-01",
+        "sub-02_protocol-sit_run-02",
+        "sub-02_protocol-walk_run-01",
+        "sub-03_protocol-fall_run-01",
+        "sub-03_protocol-fall_run-02",
+        "sub-03_protocol-lie_run-01",
+        "sub-03_protocol-lie_run-02",
+        "sub-03_protocol-sit_run-01",
+        "sub-03_protocol-sit_run-02",
+        "sub-03_protocol-walk_run-01",
+        "sub-04_protocol-fall_run-01",
+        "sub-04_protocol-lie_run-01",
+        "sub-04_protocol-sit_run-01",
+        "sub-04_protocol-walk_run-01",
+        "sub-07_protocol-fall_run-01",
+        "sub-07_protocol-fall_run-02",
+        "sub-07_protocol-lie_run-01",
+        "sub-07_protocol-sit_run-01",
+        "sub-07_protocol-walk_run-01",
+        "sub-08_protocol-fall_run-01",
+        "sub-08_protocol-lie_run-01",
+        "sub-08_protocol-sit_run-01",
+        "sub-08_protocol-walk_run-01",
+        "sub-09_protocol-fall_run-01",
+        "sub-09_protocol-lie_run-01",
+        "sub-09_protocol-sit_run-01",
+        "sub-09_protocol-walk_run-01"
+      ],
+      "recordings": [
+        {
+          "recording_id": "sub-01_protocol-fall_run-01",
+          "subject_id": "sub-01",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_01_fall",
+          "release_path": "recordings/sub-01/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-01_protocol-lie_run-01",
+          "subject_id": "sub-01",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_01_lie",
+          "release_path": "recordings/sub-01/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-01_protocol-sit_run-01",
+          "subject_id": "sub-01",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_01_sit",
+          "release_path": "recordings/sub-01/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-01_protocol-sit_run-02",
+          "subject_id": "sub-01",
+          "collection_protocol": "sit",
+          "run_id": "run-02",
+          "original_folder": "subject_01_sit2",
+          "release_path": "recordings/sub-01/protocol-sit/run-02"
+        },
+        {
+          "recording_id": "sub-01_protocol-walk_run-01",
+          "subject_id": "sub-01",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_01_walk",
+          "release_path": "recordings/sub-01/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-02_protocol-fall_run-01",
+          "subject_id": "sub-02",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_02_fall",
+          "release_path": "recordings/sub-02/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-02_protocol-fall_run-02",
+          "subject_id": "sub-02",
+          "collection_protocol": "fall",
+          "run_id": "run-02",
+          "original_folder": "subject_02_fall2",
+          "release_path": "recordings/sub-02/protocol-fall/run-02"
+        },
+        {
+          "recording_id": "sub-02_protocol-lie_run-01",
+          "subject_id": "sub-02",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_02_lie",
+          "release_path": "recordings/sub-02/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-02_protocol-lie_run-02",
+          "subject_id": "sub-02",
+          "collection_protocol": "lie",
+          "run_id": "run-02",
+          "original_folder": "subject_02_lie2",
+          "release_path": "recordings/sub-02/protocol-lie/run-02"
+        },
+        {
+          "recording_id": "sub-02_protocol-lie_run-03",
+          "subject_id": "sub-02",
+          "collection_protocol": "lie",
+          "run_id": "run-03",
+          "original_folder": "subject_02_lie3",
+          "release_path": "recordings/sub-02/protocol-lie/run-03"
+        },
+        {
+          "recording_id": "sub-02_protocol-sit_run-01",
+          "subject_id": "sub-02",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_02_sit",
+          "release_path": "recordings/sub-02/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-02_protocol-sit_run-02",
+          "subject_id": "sub-02",
+          "collection_protocol": "sit",
+          "run_id": "run-02",
+          "original_folder": "subject_02_sit2",
+          "release_path": "recordings/sub-02/protocol-sit/run-02"
+        },
+        {
+          "recording_id": "sub-02_protocol-walk_run-01",
+          "subject_id": "sub-02",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_02_walk",
+          "release_path": "recordings/sub-02/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-03_protocol-fall_run-01",
+          "subject_id": "sub-03",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_03_fall",
+          "release_path": "recordings/sub-03/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-03_protocol-fall_run-02",
+          "subject_id": "sub-03",
+          "collection_protocol": "fall",
+          "run_id": "run-02",
+          "original_folder": "subject_03_fall2",
+          "release_path": "recordings/sub-03/protocol-fall/run-02"
+        },
+        {
+          "recording_id": "sub-03_protocol-lie_run-01",
+          "subject_id": "sub-03",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_03_lie",
+          "release_path": "recordings/sub-03/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-03_protocol-lie_run-02",
+          "subject_id": "sub-03",
+          "collection_protocol": "lie",
+          "run_id": "run-02",
+          "original_folder": "subject_03_lie2",
+          "release_path": "recordings/sub-03/protocol-lie/run-02"
+        },
+        {
+          "recording_id": "sub-03_protocol-sit_run-01",
+          "subject_id": "sub-03",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_03_sit",
+          "release_path": "recordings/sub-03/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-03_protocol-sit_run-02",
+          "subject_id": "sub-03",
+          "collection_protocol": "sit",
+          "run_id": "run-02",
+          "original_folder": "subject_03_sit2",
+          "release_path": "recordings/sub-03/protocol-sit/run-02"
+        },
+        {
+          "recording_id": "sub-03_protocol-walk_run-01",
+          "subject_id": "sub-03",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_03_walk",
+          "release_path": "recordings/sub-03/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-04_protocol-fall_run-01",
+          "subject_id": "sub-04",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_04_fall",
+          "release_path": "recordings/sub-04/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-04_protocol-lie_run-01",
+          "subject_id": "sub-04",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_04_lie",
+          "release_path": "recordings/sub-04/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-04_protocol-sit_run-01",
+          "subject_id": "sub-04",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_04_sit",
+          "release_path": "recordings/sub-04/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-04_protocol-walk_run-01",
+          "subject_id": "sub-04",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_04_walk",
+          "release_path": "recordings/sub-04/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-07_protocol-fall_run-01",
+          "subject_id": "sub-07",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_07_fall",
+          "release_path": "recordings/sub-07/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-07_protocol-fall_run-02",
+          "subject_id": "sub-07",
+          "collection_protocol": "fall",
+          "run_id": "run-02",
+          "original_folder": "subject_07_fall2",
+          "release_path": "recordings/sub-07/protocol-fall/run-02"
+        },
+        {
+          "recording_id": "sub-07_protocol-lie_run-01",
+          "subject_id": "sub-07",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_07_lie",
+          "release_path": "recordings/sub-07/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-07_protocol-sit_run-01",
+          "subject_id": "sub-07",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_07_sit",
+          "release_path": "recordings/sub-07/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-07_protocol-walk_run-01",
+          "subject_id": "sub-07",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_07_walk",
+          "release_path": "recordings/sub-07/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-08_protocol-fall_run-01",
+          "subject_id": "sub-08",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_08_fall",
+          "release_path": "recordings/sub-08/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-08_protocol-lie_run-01",
+          "subject_id": "sub-08",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_08_lie",
+          "release_path": "recordings/sub-08/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-08_protocol-sit_run-01",
+          "subject_id": "sub-08",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_08_sit",
+          "release_path": "recordings/sub-08/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-08_protocol-walk_run-01",
+          "subject_id": "sub-08",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_08_walk",
+          "release_path": "recordings/sub-08/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-09_protocol-fall_run-01",
+          "subject_id": "sub-09",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_09_fall",
+          "release_path": "recordings/sub-09/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-09_protocol-lie_run-01",
+          "subject_id": "sub-09",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_09_lie",
+          "release_path": "recordings/sub-09/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-09_protocol-sit_run-01",
+          "subject_id": "sub-09",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_09_sit",
+          "release_path": "recordings/sub-09/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-09_protocol-walk_run-01",
+          "subject_id": "sub-09",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_09_walk",
+          "release_path": "recordings/sub-09/protocol-walk/run-01"
+        }
+      ],
+      "num_windows": 14178,
+      "shared_class_counts": {
+        "standing_walking": 9748,
+        "sitting": 1640,
+        "lying_down": 1916,
+        "falls": 874
+      }
+    },
+    "val": {
+      "subjects": [
+        "sub-05",
+        "sub-10"
+      ],
+      "recording_ids": [
+        "sub-05_protocol-fall_run-01",
+        "sub-05_protocol-fall_run-02",
+        "sub-05_protocol-lie_run-01",
+        "sub-05_protocol-sit_run-01",
+        "sub-05_protocol-walk_run-01",
+        "sub-10_protocol-fall_run-01",
+        "sub-10_protocol-lie_run-01",
+        "sub-10_protocol-lie_run-02",
+        "sub-10_protocol-sit_run-01",
+        "sub-10_protocol-walk_run-01"
+      ],
+      "recordings": [
+        {
+          "recording_id": "sub-05_protocol-fall_run-01",
+          "subject_id": "sub-05",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_05_fall",
+          "release_path": "recordings/sub-05/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-05_protocol-fall_run-02",
+          "subject_id": "sub-05",
+          "collection_protocol": "fall",
+          "run_id": "run-02",
+          "original_folder": "subject_05_fall2",
+          "release_path": "recordings/sub-05/protocol-fall/run-02"
+        },
+        {
+          "recording_id": "sub-05_protocol-lie_run-01",
+          "subject_id": "sub-05",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_05_lie",
+          "release_path": "recordings/sub-05/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-05_protocol-sit_run-01",
+          "subject_id": "sub-05",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_05_sit",
+          "release_path": "recordings/sub-05/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-05_protocol-walk_run-01",
+          "subject_id": "sub-05",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_05_walk",
+          "release_path": "recordings/sub-05/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-10_protocol-fall_run-01",
+          "subject_id": "sub-10",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_10_fall",
+          "release_path": "recordings/sub-10/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-10_protocol-lie_run-01",
+          "subject_id": "sub-10",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_10_lie",
+          "release_path": "recordings/sub-10/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-10_protocol-lie_run-02",
+          "subject_id": "sub-10",
+          "collection_protocol": "lie",
+          "run_id": "run-02",
+          "original_folder": "subject_10_lie2",
+          "release_path": "recordings/sub-10/protocol-lie/run-02"
+        },
+        {
+          "recording_id": "sub-10_protocol-sit_run-01",
+          "subject_id": "sub-10",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_10_sit",
+          "release_path": "recordings/sub-10/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-10_protocol-walk_run-01",
+          "subject_id": "sub-10",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_10_walk",
+          "release_path": "recordings/sub-10/protocol-walk/run-01"
+        }
+      ],
+      "num_windows": 4848,
+      "shared_class_counts": {
+        "standing_walking": 3429,
+        "sitting": 499,
+        "lying_down": 651,
+        "falls": 269
+      }
+    },
+    "test": {
+      "subjects": [
+        "sub-06",
+        "sub-11"
+      ],
+      "recording_ids": [
+        "sub-06_protocol-fall_run-01",
+        "sub-06_protocol-lie_run-01",
+        "sub-06_protocol-sit_run-01",
+        "sub-06_protocol-walk_run-01",
+        "sub-11_protocol-fall_run-01",
+        "sub-11_protocol-lie_run-01",
+        "sub-11_protocol-sit_run-01",
+        "sub-11_protocol-walk_run-01"
+      ],
+      "recordings": [
+        {
+          "recording_id": "sub-06_protocol-fall_run-01",
+          "subject_id": "sub-06",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_06_fall",
+          "release_path": "recordings/sub-06/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-06_protocol-lie_run-01",
+          "subject_id": "sub-06",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_06_lie",
+          "release_path": "recordings/sub-06/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-06_protocol-sit_run-01",
+          "subject_id": "sub-06",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_06_sit",
+          "release_path": "recordings/sub-06/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-06_protocol-walk_run-01",
+          "subject_id": "sub-06",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_06_walk",
+          "release_path": "recordings/sub-06/protocol-walk/run-01"
+        },
+        {
+          "recording_id": "sub-11_protocol-fall_run-01",
+          "subject_id": "sub-11",
+          "collection_protocol": "fall",
+          "run_id": "run-01",
+          "original_folder": "subject_11_fall",
+          "release_path": "recordings/sub-11/protocol-fall/run-01"
+        },
+        {
+          "recording_id": "sub-11_protocol-lie_run-01",
+          "subject_id": "sub-11",
+          "collection_protocol": "lie",
+          "run_id": "run-01",
+          "original_folder": "subject_11_lie",
+          "release_path": "recordings/sub-11/protocol-lie/run-01"
+        },
+        {
+          "recording_id": "sub-11_protocol-sit_run-01",
+          "subject_id": "sub-11",
+          "collection_protocol": "sit",
+          "run_id": "run-01",
+          "original_folder": "subject_11_sit",
+          "release_path": "recordings/sub-11/protocol-sit/run-01"
+        },
+        {
+          "recording_id": "sub-11_protocol-walk_run-01",
+          "subject_id": "sub-11",
+          "collection_protocol": "walk",
+          "run_id": "run-01",
+          "original_folder": "subject_11_walk",
+          "release_path": "recordings/sub-11/protocol-walk/run-01"
+        }
+      ],
+      "num_windows": 4064,
+      "shared_class_counts": {
+        "standing_walking": 2829,
+        "sitting": 441,
+        "lying_down": 538,
+        "falls": 256
+      }
+    }
+  }
+}

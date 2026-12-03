@@ -1,0 +1,36 @@
+experiment:
+  name: mm_adl_baseline
+  seed: 42
+  output_dir: experiments
+
+dataset:
+  name: mm_adl
+  version: zenodo-22405011-v1.0
+  root_dir: data/mm_adl
+  split_file: splits/mm_adl_subject_splits.json
+  cache_dir: data/mm_adl/cache
+  window_seed: 42
+  window_frames: 36
+  stride_frames: 18
+  max_points_per_frame: 64
+  min_fall_frames_in_window: 3
+  label_mode: shared_4
+
+model:
+  name: pointnet_temporal
+  in_features: 5
+  point_hidden_dim: 32
+  frame_embed_dim: 64
+  temporal_hidden_dim: 64
+  dropout: 0.1
+
+training:
+  epochs: 15
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  device: auto
+  loss_type: weighted_ce
+  max_train_samples: 0
+  max_val_samples: 0
+  num_workers: 0
